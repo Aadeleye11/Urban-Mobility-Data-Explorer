@@ -3,6 +3,8 @@ from flask_cors import CORS
 from flask import Flask, jsonify, request
 from db_setup import setup_and_import  # Make sure db_setup.py is in the same folder
 
+import utils.transport
+import utils.session
 # Ensure the database and indexes are set up before starting the API
 setup_and_import()
 
